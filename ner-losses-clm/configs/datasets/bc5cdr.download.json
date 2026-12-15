@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "dataset_id": "bc5cdr",
+  "snapshot_id": "jh-corpus-dd0b3165",
+  "source_page": "https://github.com/JHnlp/BioCreative-V-CDR-Corpus",
+  "upstream_revision": "dd0b3165a94338874979a2a8aaedf74b67466b9c",
+  "release": "CDR_Data.zip at the recorded Git commit; preserve all original formats and splits",
+  "terms": "NCBI public-domain notice verified in CDR_Data/README.txt inside the pinned CDR_Data.zip archive",
+  "terms_url": "https://github.com/JHnlp/BioCreative-V-CDR-Corpus/blob/dd0b3165a94338874979a2a8aaedf74b67466b9c/CDR_Data.zip",
+  "terms_archive_member": "CDR_Data/README.txt",
+  "files": [
+    {"name": "CDR_Data.zip", "split": "original splits within archive", "url": "https://raw.githubusercontent.com/JHnlp/BioCreative-V-CDR-Corpus/dd0b3165a94338874979a2a8aaedf74b67466b9c/CDR_Data.zip", "sha256": "0a359a7f038d283a7b05b084fa73de014e7410e1f5d7034bf3fd01f016fc2444"}
+  ],
+  "pubtator_splits": [
+    {"split": "train", "archive": "CDR_Data.zip", "member": "CDR_Data/CDR.Corpus.v010516/CDR_TrainingSet.PubTator.txt"},
+    {"split": "development", "archive": "CDR_Data.zip", "member": "CDR_Data/CDR.Corpus.v010516/CDR_DevelopmentSet.PubTator.txt"},
+    {"split": "test", "archive": "CDR_Data.zip", "member": "CDR_Data/CDR.Corpus.v010516/CDR_TestSet.PubTator.txt"}
+  ]
+}

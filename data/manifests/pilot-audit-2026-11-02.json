@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "audited_at_utc": "2026-11-02T15:47:38.879186+00:00",
+  "audit_script_sha256": "81a22ea90b1f3826d27f55b8d7b428717b9b8fc7004928c77db44437cc6f8050",
+  "datasets": [
+    {
+      "dataset_id": "ncbi-disease",
+      "snapshot_id": "source-reviewed-2026-11-02",
+      "acquisition_manifest_sha256": "edf1209e8493979041311285d0a04d20635fe7434794eaf8ee5c07a659453d48",
+      "splits": {
+        "train": {
+          "documents": 592,
+          "duplicate_document_ids": 1,
+          "mentions": 5145,
+          "mentions_by_source_type": {
+            "CompositeMention": 115,
+            "DiseaseClass": 769,
+            "Modifier": 1289,
+            "SpecificDisease": 2972
+          },
+          "errors": {
+            "duplicate_text_field": 2,
+            "span_surface_mismatch": 1
+          },
+          "archive": "NCBItrainset_corpus.zip",
+          "member": "NCBItrainset_corpus.txt",
+          "member_sha256": "3577a122567916449f4127289aa6f84d49c73ff32bf64b3be5ff14e019c98c38"
+        },
+        "development": {
+          "documents": 100,
+          "duplicate_document_ids": 0,
+          "mentions": 787,
+          "mentions_by_source_type": {
+            "CompositeMention": 35,
+            "DiseaseClass": 126,
+            "Modifier": 214,
+            "SpecificDisease": 412
+          },
+          "errors": {},
+          "archive": "NCBIdevelopset_corpus.zip",
+          "member": "NCBIdevelopset_corpus.txt",
+          "member_sha256": "02db559974624ae9cbe6cd95d64d953e6926bb63afb6b25b63e53bd8b41a4b55"
+        },
+        "test": {
+          "documents": 100,
+          "duplicate_document_ids": 0,
+          "mentions": 960,
+          "mentions_by_source_type": {
+            "CompositeMention": 20,
+            "DiseaseClass": 121,
+            "Modifier": 264,
+            "SpecificDisease": 555
+          },
+          "errors": {},
+          "archive": "NCBItestset_corpus.zip",
+          "member": "NCBItestset_corpus.txt",
+          "member_sha256": "61c8050bf6979ef7b943ec1158dfc03b651ea3367d4c37356f9de4841e85c9a3"
+        }
+      },
+      "within_dataset_document_id_overlap": {
+        "development__test": 0,
+        "development__train": 0,
+        "test__train": 0
+      }
+    },
+    {
+      "dataset_id": "bc5cdr",
+      "snapshot_id": "jh-corpus-dd0b3165",
+      "acquisition_manifest_sha256": "aa00515cf0c041808d12dca1fd038e218e172f21c8161638d0c1778bbecf7ed4",
+      "splits": {
+        "train": {
+          "documents": 500,
+          "duplicate_document_ids": 0,
+          "mentions": 9385,
+          "mentions_by_source_type": {
+            "Chemical": 5203,
+            "Disease": 4182
+          },
+          "errors": {},
+          "archive": "CDR_Data.zip",
+          "member": "CDR_Data/CDR.Corpus.v010516/CDR_TrainingSet.PubTator.txt",
+          "member_sha256": "7afcec134e3d4871e74b0398d92850d3c9ac94c0bdc780003f2d60184c012bd8"
+        },
+        "development": {
+          "documents": 500,
+          "duplicate_document_ids": 0,
+          "mentions": 9591,
+          "mentions_by_source_type": {
+            "Chemical": 5347,
+            "Disease": 4244
+          },
+          "errors": {},
+          "archive": "CDR_Data.zip",
+          "member": "CDR_Data/CDR.Corpus.v010516/CDR_DevelopmentSet.PubTator.txt",
+          "member_sha256": "9e18d8e700168887a7919e62f67ac2ce2357e3f409a48ee992906abdd80fe3e5"
+        },
+        "test": {
+          "documents": 500,
+          "duplicate_document_ids": 0,
+          "mentions": 9809,
+          "mentions_by_source_type": {
+            "Chemical": 5385,
+            "Disease": 4424
+          },
+          "errors": {},
+          "archive": "CDR_Data.zip",
+          "member": "CDR_Data/CDR.Corpus.v010516/CDR_TestSet.PubTator.txt",
+          "member_sha256": "a3c48d5f35bdfce20c2371778abedc9fd24d1da092207072e5181ad53c8d0e2f"
+        }
+      },
+      "within_dataset_document_id_overlap": {
+        "development__test": 0,
+        "development__train": 0,
+        "test__train": 0
+      }
+    }
+  ],
+  "cross_dataset_document_id_overlap": [
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "train",
+      "dataset_b": "ncbi-disease",
+      "split_b": "train",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "train",
+      "dataset_b": "ncbi-disease",
+      "split_b": "development",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "train",
+      "dataset_b": "ncbi-disease",
+      "split_b": "test",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "development",
+      "dataset_b": "ncbi-disease",
+      "split_b": "train",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "development",
+      "dataset_b": "ncbi-disease",
+      "split_b": "development",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "development",
+      "dataset_b": "ncbi-disease",
+      "split_b": "test",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "test",
+      "dataset_b": "ncbi-disease",
+      "split_b": "train",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "test",
+      "dataset_b": "ncbi-disease",
+      "split_b": "development",
+      "shared_document_ids": 0
+    },
+    {
+      "dataset_a": "bc5cdr",
+      "split_a": "test",
+      "dataset_b": "ncbi-disease",
+      "split_b": "test",
+      "shared_document_ids": 0
+    }
+  ],
+  "scope": "Original gold PubTator files: document IDs, mention offsets, source types. Not a tokenization, nested/discontinuous-span, text-duplicate, or training-readiness certification."
+}

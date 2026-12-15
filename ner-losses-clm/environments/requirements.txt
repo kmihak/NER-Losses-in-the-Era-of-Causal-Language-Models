@@ -1,0 +1,10 @@
+# Direct training dependencies retained from the researcher-supplied PEFT export.
+# torch and its CUDA runtime come from the base image and are constrained at build.
+# Transitive versions are recorded inside each built image, not asserted as tested.
+transformers==5.8.1
+tokenizers==0.22.2
+peft==0.19.1
+accelerate==1.13.0
+bitsandbytes==0.49.2
+safetensors==0.7.0
+seqeval==1.2.2

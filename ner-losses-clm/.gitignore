@@ -1,0 +1,20 @@
+# This directory is intended to become a standalone code repository.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+/data/
+/results/
+/checkpoints/
+/wandb/
+# Generated container images and dependency caches belong in external storage.
+/environments/exports/
+/environments/wheels/
+*.tar
+*.tar.gz
+*.sif
+*.sqfs
+*.squashfs

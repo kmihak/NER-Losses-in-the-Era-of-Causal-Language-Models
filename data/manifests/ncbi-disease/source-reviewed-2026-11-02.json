@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "dataset_id": "ncbi-disease",
+  "snapshot_id": "source-reviewed-2026-11-02",
+  "status": "raw_acquired_not_preprocessed",
+  "acquisition_config": {
+    "schema_version": 1,
+    "dataset_id": "ncbi-disease",
+    "snapshot_id": "source-reviewed-2026-11-02",
+    "source_page": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/",
+    "release": "Complete train/development/test archives linked from the NCBI source page; snapshot label is our review date, not an upstream release number",
+    "terms": "NCBI public-domain notice",
+    "terms_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/disclaimer.html",
+    "files": [
+      {
+        "name": "NCBItrainset_corpus.zip",
+        "split": "train",
+        "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBItrainset_corpus.zip",
+        "sha256": null
+      },
+      {
+        "name": "NCBIdevelopset_corpus.zip",
+        "split": "development",
+        "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBIdevelopset_corpus.zip",
+        "sha256": null
+      },
+      {
+        "name": "NCBItestset_corpus.zip",
+        "split": "test",
+        "url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBItestset_corpus.zip",
+        "sha256": null
+      }
+    ]
+  },
+  "acquisition_script_sha256": "9a9550e883e1349d7488caba3980eaed3b240ca0747bf0b97c2cf542754dbd69",
+  "checksum_note": "Hashes identify acquired bytes; do not imply publisher authentication.",
+  "files": [
+    {
+      "name": "NCBItrainset_corpus.zip",
+      "split": "train",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBItrainset_corpus.zip",
+      "resolved_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBItrainset_corpus.zip",
+      "retrieved_at_utc": "2026-11-02T15:44:49.369485+00:00",
+      "sha256": "26157233d70aeda0b2ac1dda4fc9369b0717bd888f5afe511d0c1c6a5ad307a0",
+      "bytes": 324523,
+      "response_headers": {
+        "ETag": null,
+        "Last-Modified": "Tue, 27 Aug 2013 21:48:54 GMT",
+        "Content-Type": "application/zip"
+      },
+      "zip_members": [
+        {
+          "name": "NCBItrainset_corpus.txt",
+          "bytes": 1045965
+        }
+      ]
+    },
+    {
+      "name": "NCBIdevelopset_corpus.zip",
+      "split": "development",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBIdevelopset_corpus.zip",
+      "resolved_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBIdevelopset_corpus.zip",
+      "retrieved_at_utc": "2026-11-02T15:44:49.782596+00:00",
+      "sha256": "61681ad09356619c8f4f3e1738663dd007ad0135720fdc90195120fea944cbe9",
+      "bytes": 57666,
+      "response_headers": {
+        "ETag": null,
+        "Last-Modified": "Tue, 27 Aug 2013 21:48:53 GMT",
+        "Content-Type": "application/zip"
+      },
+      "zip_members": [
+        {
+          "name": "NCBIdevelopset_corpus.txt",
+          "bytes": 178373
+        }
+      ]
+    },
+    {
+      "name": "NCBItestset_corpus.zip",
+      "split": "test",
+      "requested_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBItestset_corpus.zip",
+      "resolved_url": "https://www.ncbi.nlm.nih.gov/CBBresearch/Dogan/DISEASE/NCBItestset_corpus.zip",
+      "retrieved_at_utc": "2026-11-02T15:44:50.246995+00:00",
+      "sha256": "b978442f39c739deb6619c70e7b07327d9eb1b71aff64996c02a592435583f46",
+      "bytes": 60234,
+      "response_headers": {
+        "ETag": null,
+        "Last-Modified": "Tue, 27 Aug 2013 21:48:53 GMT",
+        "Content-Type": "application/zip"
+      },
+      "zip_members": [
+        {
+          "name": "NCBItestset_corpus.txt",
+          "bytes": 189219
+        }
+      ]
+    }
+  ]
+}

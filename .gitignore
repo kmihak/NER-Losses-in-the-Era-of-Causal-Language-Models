@@ -1,0 +1,33 @@
+# Corpus text and private/derived data stay local. Metadata belongs in data/manifests/.
+/data/raw/
+/data/processed/
+/data/cache/
+/data/splits/private/
+/results/runs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# Container exports and dependency caches stay outside the public repository.
+/ner-losses-clm/environments/exports/
+/ner-losses-clm/environments/wheels/
+*.tar
+*.tar.gz
+*.sif
+*.sqfs
+*.squashfs
+# LaTeX build products
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc

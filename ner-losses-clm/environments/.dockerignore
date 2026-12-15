@@ -1,0 +1,7 @@
+# Only environment recipes enter the build context; no code, data or credentials.
+**
+!Dockerfile
+!requirements.txt
+!capture_environment.py
+!smoke_test.py
+!download_requirements.sh

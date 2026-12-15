@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dataset_id": "bc5cdr",
+  "snapshot_id": "jh-corpus-dd0b3165",
+  "status": "raw_acquired_not_preprocessed",
+  "acquisition_config": {
+    "schema_version": 1,
+    "dataset_id": "bc5cdr",
+    "snapshot_id": "jh-corpus-dd0b3165",
+    "source_page": "https://github.com/JHnlp/BioCreative-V-CDR-Corpus",
+    "upstream_revision": "dd0b3165a94338874979a2a8aaedf74b67466b9c",
+    "release": "CDR_Data.zip at the recorded Git commit; preserve all original formats and splits",
+    "terms": "Repository makes corpus available for public research; an explicit redistribution license has not been verified",
+    "terms_url": "https://github.com/JHnlp/BioCreative-V-CDR-Corpus/blob/dd0b3165a94338874979a2a8aaedf74b67466b9c/README.md",
+    "files": [
+      {
+        "name": "CDR_Data.zip",
+        "split": "original splits within archive",
+        "url": "https://raw.githubusercontent.com/JHnlp/BioCreative-V-CDR-Corpus/dd0b3165a94338874979a2a8aaedf74b67466b9c/CDR_Data.zip",
+        "sha256": null
+      }
+    ]
+  },
+  "acquisition_script_sha256": "9a9550e883e1349d7488caba3980eaed3b240ca0747bf0b97c2cf542754dbd69",
+  "checksum_note": "Hashes identify acquired bytes; do not imply publisher authentication.",
+  "files": [
+    {
+      "name": "CDR_Data.zip",
+      "split": "original splits within archive",
+      "requested_url": "https://raw.githubusercontent.com/JHnlp/BioCreative-V-CDR-Corpus/dd0b3165a94338874979a2a8aaedf74b67466b9c/CDR_Data.zip",
+      "resolved_url": "https://raw.githubusercontent.com/JHnlp/BioCreative-V-CDR-Corpus/dd0b3165a94338874979a2a8aaedf74b67466b9c/CDR_Data.zip",
+      "retrieved_at_utc": "2026-11-02T15:45:58.839291+00:00",
+      "sha256": "0a359a7f038d283a7b05b084fa73de014e7410e1f5d7034bf3fd01f016fc2444",
+      "bytes": 20403150,
+      "response_headers": {
+        "ETag": "\"bc68cc30f59622015a507ac5affc2caf5f70ec3ee79726f938c8c277a91179ab\"",
+        "Last-Modified": null,
+        "Content-Type": "application/zip"
+      },
+      "zip_members": [
+        {
+          "name": "CDR_Data/",
+          "bytes": 0
+        },
+        {
+          "name": "CDR_Data/.DS_Store",
+          "bytes": 6148
+        },
+        {
+          "name": "__MACOSX/",
+          "bytes": 0
+        },
+        {
+          "name": "__MACOSX/CDR_Data/",
+          "bytes": 0
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._.DS_Store",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/BC5CDR.corpus.pdf",
+          "bytes": 769565
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._BC5CDR.corpus.pdf",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/BC5CDR.overview.pdf",
+          "bytes": 250806
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._BC5CDR.overview.pdf",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/BC5CDR.presentation.pdf",
+          "bytes": 16672687
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._BC5CDR.presentation.pdf",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/",
+          "bytes": 0
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/.DS_Store",
+          "bytes": 6148
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/",
+          "bytes": 0
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._.DS_Store",
+          "bytes": 120
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/CDR_DevelopmentSet.BioC.xml",
+          "bytes": 2538784
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._CDR_DevelopmentSet.BioC.xml",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/CDR_DevelopmentSet.PubTator.txt",
+          "bytes": 1127990
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._CDR_DevelopmentSet.PubTator.txt",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/CDR_TestSet.BioC.xml",
+          "bytes": 2666867
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._CDR_TestSet.BioC.xml",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/CDR_TestSet.PubTator.txt",
+          "bytes": 1168687
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._CDR_TestSet.PubTator.txt",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/CDR_TrainingSet.BioC.xml",
+          "bytes": 2519542
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._CDR_TrainingSet.BioC.xml",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/CDR.Corpus.v010516/CDR_TrainingSet.PubTator.txt",
+          "bytes": 1129998
+        },
+        {
+          "name": "__MACOSX/CDR_Data/CDR.Corpus.v010516/._CDR_TrainingSet.PubTator.txt",
+          "bytes": 190
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._CDR.Corpus.v010516",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/DNorm.TestSet/",
+          "bytes": 0
+        },
+        {
+          "name": "CDR_Data/DNorm.TestSet/TestSet.DNorm.BioC.xml",
+          "bytes": 1557365
+        },
+        {
+          "name": "__MACOSX/CDR_Data/DNorm.TestSet/",
+          "bytes": 0
+        },
+        {
+          "name": "__MACOSX/CDR_Data/DNorm.TestSet/._TestSet.DNorm.BioC.xml",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/DNorm.TestSet/TestSet.DNorm.PubTator.txt",
+          "bytes": 913288
+        },
+        {
+          "name": "__MACOSX/CDR_Data/DNorm.TestSet/._TestSet.DNorm.PubTator.txt",
+          "bytes": 190
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._DNorm.TestSet",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/README.txt",
+          "bytes": 2841
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._README.txt",
+          "bytes": 171
+        },
+        {
+          "name": "CDR_Data/tmChem.TestSet/",
+          "bytes": 0
+        },
+        {
+          "name": "CDR_Data/tmChem.TestSet/TestSet.tmChem.BioC.xml",
+          "bytes": 1669151
+        },
+        {
+          "name": "__MACOSX/CDR_Data/tmChem.TestSet/",
+          "bytes": 0
+        },
+        {
+          "name": "__MACOSX/CDR_Data/tmChem.TestSet/._TestSet.tmChem.BioC.xml",
+          "bytes": 190
+        },
+        {
+          "name": "CDR_Data/tmChem.TestSet/TestSet.tmChem.PubTator.txt",
+          "bytes": 932385
+        },
+        {
+          "name": "__MACOSX/CDR_Data/tmChem.TestSet/._TestSet.tmChem.PubTator.txt",
+          "bytes": 190
+        },
+        {
+          "name": "__MACOSX/CDR_Data/._tmChem.TestSet",
+          "bytes": 190
+        },
+        {
+          "name": "__MACOSX/._CDR_Data",
+          "bytes": 190
+        }
+      ]
+    }
+  ]
+}

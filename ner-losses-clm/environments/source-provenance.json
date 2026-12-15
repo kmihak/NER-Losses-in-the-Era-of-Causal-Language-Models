@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "adapted_on": "2026-11-03",
+  "source": "Researcher-supplied local start-bioner-corpus files; not a paper reproduction environment",
+  "upstream_commit": null,
+  "license": "Not supplied for these local recipes; no upstream license inferred",
+  "originals_modified": false,
+  "source_files": [
+    {"path": "start-bioner-corpus/README.md", "sha256": "635b9ffaabd6166c126befd4490e8639e87306a8f1a6088e9afe85d61a4f3817"},
+    {"path": "start-bioner-corpus/download_requirements.sh", "sha256": "9e143c2b1e804bec6236c6a6a6bf1ac029afbd8273bcbb0a6fd852d79ba12694"},
+    {"path": "start-bioner-corpus/peft/Dockerfile", "sha256": "958865b446fdc7a42d1e474f226d6368802212569b57106a081fcea88c80af55"},
+    {"path": "start-bioner-corpus/peft/Dockerfile_init", "sha256": "be023a6e8b4fa84d4d89cef3768a300ab491bbb2d1df15c2529c49ffb43a7f65"},
+    {"path": "start-bioner-corpus/peft/requirements_peft.txt", "sha256": "7f3a2f8fcf3e116c1d5ada56df18093fa07712a1ee15018530ae0193989e851b"}
+  ],
+  "retained": ["PyTorch 2.5.1 CUDA 12.4 cuDNN 9 devel base", "selected exact direct package versions from requirements_peft.txt", "separate Charliecloud builder and run-image storage", "Slurm interactive GPU check and ch-fromhost NVIDIA injection"],
+  "removed": ["local Conda file URLs", "unrelated retrieval, audio, spaCy, SFT, tuning and analysis packages", "standard-library pathlib backport", "duplicate Dockerfile_init", "personal server paths and task-specific training commands", "Singularity-only package workflow", "blanket NVIDIA library deletion workaround", "tokens expanded into command-line arguments"],
+  "added": ["uv 0.13.7, verified published on PyPI", "base-package constraints", "installed-version and recipe-hash inventories", "offline synthetic LoRA plus task-head smoke check", "optional CUDA and bitsandbytes NF4 check", "Docker save versus flattened export distinction", "portable clean archive versus host-specific injected copy", "optional wheel helper with image constraints and SHA-256 inventory"],
+  "validation_status": "Recipe adapted; full image build and target A100 runtime validation pending",
+  "package_metadata_sources": [
+    "https://pypi.org/pypi/transformers/5.8.1/json",
+    "https://pypi.org/pypi/peft/0.19.1/json",
+    "https://pypi.org/pypi/accelerate/1.13.0/json",
+    "https://pypi.org/pypi/bitsandbytes/0.49.2/json",
+    "https://pypi.org/pypi/uv/0.13.7/json",
+    "https://pypi.org/pypi/seqeval/1.2.2/json"
+  ]
+}
